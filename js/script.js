@@ -339,7 +339,7 @@ const menuData = [
         description: 'برجر – دجاج – كاتشب – خس - جبن',
         image: 'imgs/الوجبات برجر B/B1.png',
         sizes: [
-            { label: 'الـــســعــر : ', short: '', price: 7 }
+            { label: 'السعر ', short: '', price: 7 }
         ]
     },
     {
@@ -471,7 +471,7 @@ const menuData = [
         category: 'Almtabaq',
         categoryName: 'مطبق',
         description: 'يحتوي على جن شيدر و جبن سائل',
-        image: 'imgs/ذرة C/M8.png',
+        image: 'imgs/M المطبق/M8.png',
         sizes: [
             { label: 'الـــســعــر : ', short: '', price: 10 }
         ]
@@ -495,7 +495,7 @@ const menuData = [
         category: 'KunafaCup',
         categoryName: 'ذكوب كنافةة',
         description: 'جلاكسي – كندر – سنكرز ... 24 حبة – 36 حبة – 48 حبة',
-        image: 'imgs/كـوب كــنـــافـــة  CU/CU2.png',
+         image: 'imgs/كـوب كــنـــافـــة  CU/CU2.png',
         sizes: [
             { label: 'صغير (24 قطع)',   short: 'S',  price: 25 },
             { label: 'وسط (36 قطعة)',  short: 'M',  price: 38 },

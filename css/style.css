@@ -558,12 +558,13 @@ img {
     position: relative;
     height: 250px;
     overflow: hidden;
+    background-color: #f8f8f8; 
 }
 
 .menu-item-image img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     transition: var(--transition);
 }
 
@@ -711,13 +712,18 @@ img {
 
 .sizes-grid .size-cell:only-child .sc-label {
     font-size: 0.95rem;
-    color: var(--text-muted);
+    /* color: var(--text-muted); */
+    color: #1a1a1a;
     font-weight: 600;
 }
 
 .sizes-grid .size-cell:only-child .sc-price {
     font-size: 1.5rem;
     color: var(--primary-color);
+}
+
+.sizes-grid label{
+    color: #1a1a1a;
 }
 
 /* ========== Order Button ========== */
